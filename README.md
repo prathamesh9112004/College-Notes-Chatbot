@@ -114,9 +114,9 @@ Students can interact with their notes instead of manually searching through len
 
 ## 👨‍💻 Developer
 
-**Rushikesh Kolhe**
+**Prathamesh Sonawane**
 
-GitHub: [@mgneropj](https://github.com/mgneropj)
+GitHub: [@prathamesh9112004](https://github.com/prathamesh9112004)
 
 ---
 
